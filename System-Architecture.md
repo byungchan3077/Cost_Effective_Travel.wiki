@@ -14,7 +14,7 @@ Our project is built on a **Modular Architecture** to ensure clear separation of
 1. **User Input:** CLI arguments (`--budget 2000000 --days 10`)
 2. **Data Ingestion:**
    * `api` fetches Exchange Rates (Current & Historic).
-   * `data` loads Prices (Big Mac, Latte, Rent).
+   * `data` loads Prices (Big Mac, Americano, avg_hotel_krw).
 3. **Merging:** `logic/merger.py` creates a unified dictionary keying by **Country Code**.
 4. **Calculation:** `logic/calculator.py` computes the **PPI (Purchasing Power Index)**.
 5. **Output:** The result is sorted by score and printed to the terminal.
