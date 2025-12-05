@@ -1,14 +1,14 @@
 # ✈️ Welcome to the Cost_Effective_Travel Wiki!
 
-**Cost_Effective_Travel** is a smart data analysis tool that calculates the **"Real Purchasing Power"** of your budget to recommend the most cost-effective travel destinations.
+**Cost_Effective_Travel** is a specialized data analysis tool that calculates the **"Real Purchasing Power Index (PPI)"** of your budget. It helps travelers find destinations where they can live the most luxurious life for the same amount of money.
 
 ## 🎯 Project Goal
-* **What:** Develop a CLI tool combining real-time Exchange Rates (API) and Cost of Living Indices (CSV).
-* **Why:** To help travelers avoid financial pitfalls by revealing the true value of their money abroad.
+* **What:** Analyze travel efficiency by combining **Real-time Exchange Trends** and **Local Survival Costs**.
+* **Why:** To identify destinations where the currency is undervalued (on sale) and the cost of living is low.
 * **How:**
-    1. Fetch real-time exchange rates.
-    2. Load local cost-of-living data (e.g., Big Mac Index).
-    3. Calculate a **Purchasing Power Score** for 40+ popular destinations.
+    1. **Input:** Total Budget & Duration.
+    2. **Process:** Calculate 'Local Survival Basket' and 'Exchange Rate Index'.
+    3. **Output:** A standardized score (Baseline: 100) and a Top 5 ranking.
 
 ## 👨‍💻 Team & Roles
 * **API Lead:** (Name) - `feature/currency-api`
@@ -18,5 +18,5 @@
 
 ## 📚 Documentation Index
 * [[System Architecture]] - Folder structure and data flow.
-* [[Data Spec]] - **(Must Read)** Interface agreements for collaboration.
-* [[Algorithm Logic]] - Formulas for calculating the efficiency score.
+* [[Data Spec]] - **(Must Read)** Interface agreements and data structures.
+* [[Algorithm Logic]] - The formulas for Survival Basket and Rate Index.
