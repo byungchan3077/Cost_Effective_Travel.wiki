@@ -11,10 +11,10 @@
     3. **Output:** A ranked list of **pre-selected popular countries**, sorted by their PPI score.
 
 ## 👨‍💻 Team & Roles
-* **API Lead:** (Name) - `feature/currency-api`
-* **Data Lead:** (Name) - `feature/data-loader`
-* **Logic Lead:** (Name) - `feature/calc-logic`
-* **CLI/PM:** (Name) - `feature/cli-app`
+* **API Lead:** (Junsoo Hong) - `feature/currency-api`
+* **Data Lead:** (Sinwoo Kim) - `feature/data-loader`
+* **Logic Lead:** (Junseop Kim) - `feature/calc-logic`
+* **CLI/PM:** (Byungchan Kim) - `feature/cli-app`
 
 ## 📚 Documentation Index
 * [[System Architecture]] - Folder structure and data flow.
