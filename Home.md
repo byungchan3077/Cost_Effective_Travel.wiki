@@ -1,14 +1,14 @@
 # ✈️ Welcome to the Cost_Effective_Travel Wiki!
 
-**Cost_Effective_Travel** is a specialized data analysis tool that calculates the **"Real Purchasing Power Index (PPI)"** of your budget. It helps travelers find destinations where they can live the most luxurious life for the same amount of money.
+**Cost_Effective_Travel** is a specialized data analysis tool that calculates the **"Real Purchasing Power Index (PPI)"** of your budget. It compares 30+ popular travel destinations to find where you can live the most luxurious life for the same amount of money.
 
 ## 🎯 Project Goal
-* **What:** Analyze travel efficiency by combining **Real-time Exchange Trends** and **Local Survival Costs**.
+* **What:** Develop a CLI tool combining **Real-time Exchange Trends** and **Local Survival Costs**.
 * **Why:** To identify destinations where the currency is undervalued (on sale) and the cost of living is low.
 * **How:**
     1. **Input:** Total Budget & Duration.
     2. **Process:** Calculate 'Local Survival Basket' and 'Exchange Rate Index'.
-    3. **Output:** A standardized score (Baseline: 100) and a Top 5 ranking.
+    3. **Output:** A ranked list of **pre-selected popular countries**, sorted by their PPI score.
 
 ## 👨‍💻 Team & Roles
 * **API Lead:** (Name) - `feature/currency-api`
