@@ -38,17 +38,17 @@ The Data module MUST return a dictionary with specific cost items loaded from CS
 {
     "USD": {
         "big_mac": 5.69,        # Price of 1 Big Mac
-        "americano": 5.50,          # Price of 1 Starbucks Latte
+        "starbucks": 5.50,          # Price of 1 Starbucks Latte
         "avg_hotel_krw": 2000.0  # Monthly Rent (1 Bedroom, Outside Center)
     },
     "JPY": {
         "big_mac": 450.0,
-        "americano": 490.0,
+        "starbucks": 490.0,
         "avg_hotel_krw": 70000.0
     },
     "VND": {
         "big_mac": 74000.0,
-        "americano": 50000.0,
+        "starbucks": 50000.0,
         "avg_hotel_krw": 8000000.0
     }
 }
@@ -66,7 +66,7 @@ This is the internal structure used by the Calculator. It combines API and Data 
         "moving_avg_rate": 1350.00,
         # From CSV
         "big_mac": 5.69,
-        "americano": 5.50,
+        "starbucks": 5.50,
         "avg_hotel_krw": 2000.0
     },
     # ... other countries
