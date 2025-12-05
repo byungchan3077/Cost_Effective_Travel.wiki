@@ -28,6 +28,7 @@ The API module **MUST** return a dictionary mapping **ISO Country Codes** to **E
     }
 }
 ```
+---
 
 # 2. Cost of Living Data (src/data/data_loader.py)
 The Data module MUST return a dictionary with specific cost items loaded from CSV.
@@ -52,6 +53,7 @@ The Data module MUST return a dictionary with specific cost items loaded from CS
     }
 }
 ```
+---
 
 # 3. Merged Data Structure (src/logic/merger.py)
 This is the internal structure used by the Calculator. It combines API and Data modules.
@@ -70,6 +72,7 @@ This is the internal structure used by the Calculator. It combines API and Data 
     # ... other countries
 }
 ```
+---
 
 # 4. Metadata Reference (src/resources/country_metadata.json)
 Used only for UI Display (formatting the final report).
