@@ -1,6 +1,6 @@
 # ✈️ Welcome to the Cost_Effective_Travel Wiki!
 
-**Cost_Effective_Travel** is a specialized data analysis tool that calculates the **"Real Purchasing Power Index (PPI)"** of your budget. It compares 30+ popular travel destinations to find where you can live the most luxurious life for the same amount of money.
+**Cost_Effective_Travel** is a specialized data analysis tool that calculates the **"Real Purchasing Power Index (PPI)"** of your budget. It compares 14 popular travel destinations to find where you can live the most luxurious life for the same amount of money.
 
 ## 🎯 Project Goal
 * **What:** Develop a CLI tool combining **Real-time Exchange Trends** and **Local Survival Costs**.
