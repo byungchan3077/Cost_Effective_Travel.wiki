@@ -16,6 +16,10 @@
 * **Logic Lead:** (Junseop Kim) - `feature/calc-logic`
 * **CLI/PM:** (Byungchan Kim) - `feature/cli-app`
 
+## ✍️ Commit Message and PR Rules
+All team contributors must strictly adhere to the following commit message structure for clear traceability and clean history management.
+Commit Message Format: type: simple introduction (Fixes #issue number)
+
 ## 📚 Documentation Index
 * [[System Architecture]] - Folder structure and data flow.
 * [[Data Spec]] - **(Must Read)** Interface agreements and data structures.
