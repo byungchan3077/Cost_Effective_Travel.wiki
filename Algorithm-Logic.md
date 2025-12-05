@@ -1,7 +1,5 @@
 ### 📄 Page 4: Algorithm Logic
-(제목: `Algorithm Logic`)
 
-```markdown
 # 🧮 Purchasing Power Index (PPI) Algorithm
 
 We calculate the **PPI Score** based on the "Local Survival Basket" and "Exchange Rate Trend".
