@@ -6,7 +6,7 @@ The baseline score is **100** (Break-even).
 ## 1. Input Variables
 * **Daily Budget (KRW):** `Total Budget / Duration`
 * **LSB (Local Survival Basket):** Minimum daily cost in local currency.
-  > Formula: `(3 * BigMac) + (2 * Latte) + (Rent_Monthly / 30)`
+  > Formula: `(3 * BigMac) + (2 * Americano) + (avg_hotel_krw)`
 * **R (Rate Index):** Financial discount factor based on trends.
   > Formula: `(MovingAvg - CurrentRate) / MovingAvg`
   * *If R > 0, the currency is cheaper than usual (Good).*
