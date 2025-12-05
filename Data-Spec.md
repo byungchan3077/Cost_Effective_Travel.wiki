@@ -26,8 +26,8 @@ The API module **MUST** return a dictionary mapping **ISO Country Codes** to **E
         "current_rate": 0.055,     # NOT 5.5 (Normalized to 1 Dong)
         "moving_avg_rate": 0.054
     }
-}```
-
+}
+```
 
 # 2. Cost of Living Data (src/data/data_loader.py)
 The Data module MUST return a dictionary with specific cost items loaded from CSV.
@@ -50,7 +50,8 @@ The Data module MUST return a dictionary with specific cost items loaded from CS
         "latte": 50000.0,
         "rent_monthly": 8000000.0
     }
-}```
+}
+```
 
 # 3. Merged Data Structure (src/logic/merger.py)
 This is the internal structure used by the Calculator. It combines API and Data modules.
@@ -67,7 +68,8 @@ This is the internal structure used by the Calculator. It combines API and Data 
         "rent_monthly": 2000.0
     },
     # ... other countries
-}```
+}
+```
 
 # 4. Metadata Reference (src/resources/country_metadata.json)
 Used only for UI Display (formatting the final report).
@@ -84,5 +86,6 @@ Used only for UI Display (formatting the final report).
         "name_eng": "Japan",
         "emoji": "🇯🇵"
     }
-}```
+}
+```
 
