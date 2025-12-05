@@ -38,18 +38,18 @@ The Data module MUST return a dictionary with specific cost items loaded from CS
 {
     "USD": {
         "big_mac": 5.69,        # Price of 1 Big Mac
-        "latte": 5.50,          # Price of 1 Starbucks Latte
-        "rent_monthly": 2000.0  # Monthly Rent (1 Bedroom, Outside Center)
+        "americano": 5.50,          # Price of 1 Starbucks Latte
+        "avg_hotel_krw": 2000.0  # Monthly Rent (1 Bedroom, Outside Center)
     },
     "JPY": {
         "big_mac": 450.0,
-        "latte": 490.0,
-        "rent_monthly": 70000.0
+        "americano": 490.0,
+        "avg_hotel_krw": 70000.0
     },
     "VND": {
         "big_mac": 74000.0,
-        "latte": 50000.0,
-        "rent_monthly": 8000000.0
+        "americano": 50000.0,
+        "avg_hotel_krw": 8000000.0
     }
 }
 ```
@@ -66,15 +66,15 @@ This is the internal structure used by the Calculator. It combines API and Data 
         "moving_avg_rate": 1350.00,
         # From CSV
         "big_mac": 5.69,
-        "latte": 5.50,
-        "rent_monthly": 2000.0
+        "americano": 5.50,
+        "avg_hotel_krw": 2000.0
     },
     # ... other countries
 }
 ```
 ---
 
-# 4. Metadata Reference (src/resources/country_metadata.json)
+# 4. Metadata Reference (src/data/country_metadata.json)
 Used only for UI Display (formatting the final report).
 
 ```json
