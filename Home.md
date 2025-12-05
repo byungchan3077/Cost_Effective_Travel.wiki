@@ -17,7 +17,7 @@
 * **CLI/PM:** (Byungchan Kim) - `feature/cli-app`
 
 ## ✍️ Commit Message and PR Rules
-All team contributors must strictly adhere to the following commit message structure for clear traceability and clean history management.
+All team contributors must strictly adhere to the following commit message and PR structure for clear traceability and clean history management.
 * Commit Message Format: [type]: simple introduction (Fixes #issue number)
 * example: chore: Create Data folder (Fixes #12) 
 
