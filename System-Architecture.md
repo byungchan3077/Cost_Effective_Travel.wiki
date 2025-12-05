@@ -1,21 +1,20 @@
 # 🏗️ System Architecture
 
-Our project follows a **Modular Architecture** to ensure scalability and maintainability.
+Our project is built on a **Modular Architecture** to ensure clear separation of concerns.
 
 ## 📂 Folder Structure & Responsibilities
-* **`src/api`**: Handles external communication (Korea Eximbank API).
-* **`src/data`**: Manages static data ingestion (CSV loading).
-* **`src/logic`**: Core algorithms (Calculator, Merger).
-* **`src/services`**: Orchestrates the flow between API, Data, and Logic.
-* **`src/report`**: Handles output generation (Terminal display, File export).
-* **`src/config`**: Manages environment variables and settings.
-* **`src/resources`**: Stores static assets like `country_metadata.json`.
+* **`src/api`**: Fetches dynamic financial data (Current Rate & Moving Average).
+* **`src/data`**: Loads static cost-of-living data (Big Mac, Latte, Rent).
+* **`src/logic`**: Contains the core mathematical formulas (`calculator.py`) and data merging logic (`merger.py`).
+* **`src/services`**: Orchestrates the flow: `Input -> Fetch -> Merge -> Calc -> Output`.
+* **`src/report`**: Handles formatting and file export (`result.txt`).
+* **`src/resources`**: Stores mapping data like Country Names and Flags.
 
 ## 🔄 Data Flow Pipeline
-1. **User Input:** User runs the CLI with arguments (e.g., `--budget 2000000 --days 5`).
-2. **Ingestion:**
-   * `api` module fetches real-time rates.
-   * `data` module loads static price indices.
-3. **Merging:** `logic/merger.py` combines datasets using **ISO Country Codes** (e.g., USD, JPY).
-4. **Calculation:** `logic/calculator.py` computes the Purchasing Power Score.
-5. **Output:** `report` module displays the Top 5 destinations and saves `result.txt`.
+1. **User Input:** CLI arguments (`--budget 2000000 --days 10`)
+2. **Data Ingestion:**
+   * `api` fetches Exchange Rates (Current & Historic).
+   * `data` loads Prices (Big Mac, Latte, Rent).
+3. **Merging:** `logic/merger.py` creates a unified dictionary keying by **Country Code**.
+4. **Calculation:** `logic/calculator.py` computes the **PPI (Purchasing Power Index)**.
+5. **Output:** The result is sorted by score and printed to the terminal.
