@@ -77,16 +77,16 @@ This is the internal structure used by the Calculator. It combines API and Data 
 # 4. Metadata Reference (src/resources/country_metadata.json)
 Used only for UI Display (formatting the final report).
 
-```python
+```json
 {
     "USD": {
-        "name_kr": "미국",
-        "name_eng": "United States",
+        "name": "United States",
+        "region": "America",
         "emoji": "🇺🇸"
     },
     "JPY": {
-        "name_kr": "일본",
-        "name_eng": "Japan",
+        "name": "Japan",
+        "region": "Asia",
         "emoji": "🇯🇵"
     }
 }
