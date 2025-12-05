@@ -5,10 +5,9 @@ Our project is built on a **Modular Architecture** to ensure clear separation of
 ## 📂 Folder Structure & Responsibilities
 * **`src/api`**: Fetches dynamic financial data (Current Rate & Moving Average).
 * **`src/data`**: Loads static cost-of-living data (Big Mac, Latte, Rent).
-* **`src/logic`**: Contains the core mathematical formulas (`calculator.py`) and data merging logic (`merger.py`).
-* **`src/services`**: Orchestrates the flow: `Input -> Fetch -> Merge -> Calc -> Output`.
-* **`src/report`**: Handles formatting and file export (`result.txt`).
-* **`src/resources`**: Stores mapping data like Country Names and Flags.
+* **`src/logic`**: Contains the core mathematical formulas (`calculator.py`).
+* **`src/util`**: serves as the generic toolbox or toolkit for your entire project.
+
 
 ## 🔄 Data Flow Pipeline
 1. **User Input:** CLI arguments (`--budget 2000000 --days 10`)
