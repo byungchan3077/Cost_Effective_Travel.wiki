@@ -1,4 +1,4 @@
-# 🤝 Data Input/Output Specification
+# Data Input/Output Specification
 
 This document defines the **Strict Interface** between modules.
 **Developers must strictly follow these variable names and structures.**
@@ -10,7 +10,7 @@ The API module **MUST** return a dictionary mapping **ISO Country Codes** to **E
 
 * **Return Type:** `Dict[str, Dict[str, float]]`
 * **Key:** Country Code (ISO 3-letter, Uppercase, e.g., "USD")
-* **Unit:** **KRW per 1 Unit** (⚠️ JPY/VND must be divided by 100 before returning)
+* **Unit:** **KRW per 1 Unit** (JPY/VND must be divided by 100 before returning)
 
 ```python
 {
