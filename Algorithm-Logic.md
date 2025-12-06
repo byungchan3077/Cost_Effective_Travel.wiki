@@ -1,4 +1,4 @@
-# 🧮 Purchasing Power Index (PPI) Algorithm
+# Purchasing Power Index (PPI) Algorithm
 
 We calculate the **PPI Score** based on the "Local Survival Basket" and "Exchange Rate Trend".
 The baseline score is **100** (Break-even).
