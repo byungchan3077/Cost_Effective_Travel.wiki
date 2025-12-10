@@ -4,7 +4,7 @@ Our project is built on a **Modular Architecture** to ensure clear separation of
 
 ## Folder Structure & Responsibilities
 * **`src/api`**: Fetches dynamic financial data (Current Rate & Moving Average).
-* **`src/data`**: Loads static cost-of-living data (Big Mac, Latte, Rent).
+* **`src/data`**: Loads static cost-of-living data (Big Mac, Latte, Rent) and combine with api datas.
 * **`src/logic`**: Contains the core mathematical formulas (`calculator.py`).
 * **`src/util`**: serves as the generic toolbox or toolkit for your entire project.
 
