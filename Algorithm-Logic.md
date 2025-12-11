@@ -21,7 +21,7 @@ Where:
 > **Adjusted Survival Cost (KRW) = LSB * (1 - R) * CurrentRate**
 
 ## 3. Interpretation (Baseline: 100)
-* **Score > 100:** ✅ **Rich.** Your budget exceeds the survival cost.
+* **Score > 100:** ✅ **Enough.** Your budget exceeds the survival cost.
     * *Example: 150 = You have 1.5x the money needed for a comfortable life.*
 * **Score = 100:** ⚠️ **Fair.** You have exactly enough to survive.
 * **Score < 100:** ❌ **Poor.** You cannot afford the basic survival basket.
