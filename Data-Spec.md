@@ -15,16 +15,16 @@ The API module **MUST** return a dictionary mapping **ISO Country Codes** to **E
 ```python
 {
     "USD": {
-        "current_rate": 1430.50,   # Today's Rate
-        "moving_avg_rate": 1350.00 # 1-Year Moving Average
+        "Currency": 1430.50,   # Today's Rate
+        "50-day_MA": 1350.00 # 1-Year Moving Average
     },
     "JPY": {
-        "current_rate": 9.05,      # NOT 905.0 (Normalized to 1 Yen)
-        "moving_avg_rate": 9.20
+        "Currency": 9.05,      # NOT 905.0 (Normalized to 1 Yen)
+        "50-day_MA": 9.20
     },
     "VND": {
-        "current_rate": 0.055,     # NOT 5.5 (Normalized to 1 Dong)
-        "moving_avg_rate": 0.054
+        "Currency": 0.055,     # NOT 5.5 (Normalized to 1 Dong)
+        "50-day_MA": 0.054
     }
 }
 ```
@@ -37,19 +37,19 @@ The Data module MUST return a dictionary with specific cost items loaded from CS
 ```python
 {
     "USD": {
-        "bigmac": 5.69,        # Price of 1 Big Mac
+        "big_mac": 5.69,        # Price of 1 Big Mac
         "starbucks": 5.50,          # Price of 1 Starbucks Latte
-        "hotel": 2000.0  # Monthly Rent (1 Bedroom, Outside Center)
+        "avg_hotel_krw": 2000.0  # Monthly Rent (1 Bedroom, Outside Center)
     },
     "JPY": {
-        "bigmac": 450.0,
+        "big_mac": 450.0,
         "starbucks": 490.0,
-        "hotel": 70000.0
+        "avg_hotel_krw": 70000.0
     },
     "VND": {
         "big_mac": 74000.0,
         "starbucks": 50000.0,
-        "hotel": 8000000.0
+        "avg_hotel_krw": 8000000.0
     }
 }
 ```
@@ -62,12 +62,12 @@ This is the internal structure used by the Calculator. It combines API and Data 
 {
     "USD": {
         # From API
-        "current_rate": 1430.50,
-        "moving_avg_rate": 1350.00,
+        "Currency": 1430.50,
+        "50-day_MA": 1350.00,
         # From CSV
-        "bigmac": 5.69,
+        "big_mac": 5.69,
         "starbucks": 5.50,
-        "hotel": 2000.0
+        "avg_hotel_krw": 2000.0
     },
     # ... other countries
 }
