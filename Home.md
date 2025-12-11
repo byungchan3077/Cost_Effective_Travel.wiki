@@ -11,10 +11,10 @@
     3. **Output:** A ranked list of **pre-selected popular countries**, sorted by their PPI score.
 
 ## Team & Roles
-* **API Lead:** (Junsoo Hong) - `feature/currency-api`
-* **Data Lead:** (Sinwoo Kim) - `feature/data-loader`
-* **Logic Lead:** (Junseop Kim) - `feature/calc-logic`
-* **CLI/PM:** (Byungchan Kim) - `feature/cli-app`
+* **API Lead:** (Junsoo Hong) - `feat/api`
+* **Data Lead:** (Sinwoo Kim) - `feat/data`
+* **Logic Lead:** (Junseop Kim) - `feat/logic`
+* **CLI/PM:** (Byungchan Kim) - `feat/main`
 
 ## Commit Message and PR Rules
 All team contributors must strictly adhere to the following commit message and PR structure for clear traceability and clean history management.
