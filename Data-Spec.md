@@ -65,30 +65,14 @@ This is the internal structure used by the Calculator. It combines API and Data 
         "current_rate": 1430.50,
         "moving_avg_rate": 1350.00,
         # From CSV
-        "big_mac": 5.69,
+        "bigmac": 5.69,
         "starbucks": 5.50,
-        "avg_hotel_krw": 2000.0
+        "hotel": 2000.0
     },
     # ... other countries
 }
 ```
 ---
 
-# 4. Metadata Reference (src/data/country_metadata.json)
-Used only for UI Display (formatting the final report).
 
-```json
-{
-    "USD": {
-        "name": "United States",
-        "region": "America",
-        "emoji": "🇺🇸"
-    },
-    "JPY": {
-        "name": "Japan",
-        "region": "Asia",
-        "emoji": "🇯🇵"
-    }
-}
-```
 
