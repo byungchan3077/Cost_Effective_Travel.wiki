@@ -1,7 +1,7 @@
 # Purchasing Power Index (PPI) Algorithm
 
 We calculate the **PPI Score** based on the "Local Survival Basket" and "Exchange Rate Trend".
-The baseline score is **100** (Break-even).
+The baseline score is **1** (Break-even).
 
 ## 1. Input Variables
 * **Daily Budget (KRW):** `Total Budget / Duration`
@@ -20,7 +20,7 @@ We convert the local survival cost back to KRW, applying the discount factor $R$
 Where:
 > **Adjusted Survival Cost (KRW) = LSB * (1 - R) * CurrentRate**
 
-## 3. Interpretation (Baseline: 100)
+## 3. Interpretation (Baseline: 1)
 * **Score > 1:** ✅ **Enough.** Your budget exceeds the survival cost.
     * *Example: 1.5 = You have 1.5 the money needed for a comfortable life.*
 * **Score = 1:** ⚠️ **Fair.** You have exactly enough to survive.
